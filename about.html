@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <h1 class="title is-3">About Aliyu Bello</h1>
+    <p class="subtitle is-5">Understanding my Academic Background &amp; Motivation</p>
+    <hr>
+
+    <div class="columns is-desktop">
+        <div class="column is-4-desktop has-text-centered">
+            <div class="box">
+                <img src="profile.jpg" alt="ALIYU BELLO Profile Picture" class="image is-inline-block" style="border-radius: 8px; max-height: 280px; width: auto; object-fit: cover;">
+                <p class="title is-5 mt-3">Aliyu Bello</p>
+                <p class="subtitle is-6 text-muted">200 Level Computer Science Student</p>
+                <span class="tag is-primary">Northwest University, Kano</span>
+            </div>
+        </div>
+        <div class="column is-8-desktop">
+            <h3 class="title is-4">Who I Am</h3>
+            <p>
+                I am Aliyu Bello, an aspiring computing practitioner originally from Kano, Nigeria. I have chosen the path of Computer Science because I believe that software, systems, and organized database solutions are the prime foundations of future structural scaling in Africa. 
+            </p>
+            <p>
+                I study at <strong>Northwest University, Kano</strong> (also known as Yusuf Maitama Sule University), where I have been introduced to algorithms, operating system principles, and computer architecture. My present goal is to combine the structured data entry models of professional spreadsheets with front-end rendering engines like HTML to generate lightweight computational dashboards.
+            </p>
+
+            <h3 class="title is-4 mt-5">Academic Milestones</h3>
+            <table class="table is-striped is-fullwidth">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Milestone Details</th>
+                        <th>Institution/Platform</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024 - Present</td>
+                        <td>B.Sc. Computer Science (200 Level)</td>
+                        <td>Northwest University, Kano</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>Responsive Web Design Certification</td>
+                        <td>freeCodeCamp.org</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>Advanced Microsoft Productivity Suite Certification</td>
+                        <td>Self-Guided / Local Institute</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="title is-4 mt-5">My Core Philosophy</h3>
+            <blockquote class="box" style="border-left: 5px solid var(--primary-color);">
+                "Computing isn't just about high-level languages that execute logic in seconds. It is equally about how beautifully users understand information and layouts. Whether it is an HTML webpage layout or a Microsoft Excel budget sheet, clean communication of data is paramount."
+            </blockquote>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

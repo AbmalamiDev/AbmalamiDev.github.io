@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <h1 class="title is-3">My Core Technical Skills</h1>
+    <p class="subtitle is-5">Tools &amp; technologies I leverage to solve computing problems</p>
+    <hr>
+
+    <div class="columns is-multiline">
+        <!-- Skill 1 -->
+        <div class="column is-6">
+            <div class="box h-100">
+                <div class="media">
+                    <div class="media-left">
+                        <span class="icon is-large has-text-danger" style="font-size: 2.5rem;">
+                            <i class="fab fa-html5"></i>
+                        </span>
+                    </div>
+                    <div class="media-content">
+                        <h4 class="title is-5 mb-1">HTML (HyperText Markup Language)</h4>
+                        <p class="subtitle is-6 text-muted font-weight-bold">Web Frontend Structure</p>
+                    </div>
+                </div>
+                <div class="content mt-3">
+                    <p>I have built a robust proficiency in constructing clean, responsive, and semantic web pages using HTML. This forms the foundation of all my web-based portfolios, enabling me to map logical page layouts, design accessible tables, and format user registration grids.</p>
+                    <label class="label mb-1">Proficiency Level: 85%</label>
+                    <progress class="progress is-danger" value="85" max="100">85%</progress>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="column is-6">
+            <div class="box h-100">
+                <div class="media">
+                    <div class="media-left">
+                        <span class="icon is-large has-text-link" style="font-size: 2.5rem;">
+                            <i class="fas fa-file-excel"></i>
+                        </span>
+                    </div>
+                    <div class="media-content">
+                        <h4 class="title is-5 mb-1">Microsoft Excel</h4>
+                        <p class="subtitle is-6 text-muted font-weight-bold">Data Modelling &amp; Analysis</p>
+                    </div>
+                </div>
+                <div class="content mt-3">
+                    <p>I can create powerful operational dashboards. My skills include writing logical formulas (SUM, AVERAGE, VLOOKUP, IF models), organizing chaotic information datasets using Pivot Tables, and charting results to showcase academic or administrative data indicators clearly.</p>
+                    <label class="label mb-1">Proficiency Level: 80%</label>
+                    <progress class="progress is-link" value="80" max="100">80%</progress>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="column is-6">
+            <div class="box h-100">
+                <div class="media">
+                    <div class="media-left">
+                        <span class="icon is-large has-text-info" style="font-size: 2.5rem;">
+                            <i class="fas fa-file-word"></i>
+                        </span>
+                    </div>
+                    <div class="media-content">
+                        <h4 class="title is-5 mb-1">Microsoft Word</h4>
+                        <p class="subtitle is-6 text-muted font-weight-bold">Academic Reports &amp; Documentation</p>
+                    </div>
+                </div>
+                <div class="content mt-3">
+                    <p>Highly effective in formatting academic documents, drafting reports, creating proper tables of contents, and ensuring clean layout spacing. Essential for drafting software engineering documentation and standard Northwest University computer science project proposals.</p>
+                    <label class="label mb-1">Proficiency Level: 90%</label>
+                    <progress class="progress is-info" value="90" max="100">90%</progress>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="column is-6">
+            <div class="box h-100">
+                <div class="media">
+                    <div class="media-left">
+                        <span class="icon is-large has-text-warning" style="font-size: 2.5rem;">
+                            <i class="fas fa-file-powerpoint"></i>
+                        </span>
+                    </div>
+                    <div class="media-content">
+                        <h4 class="title is-5 mb-1">Microsoft PowerPoint</h4>
+                        <p class="subtitle is-6 text-muted font-weight-bold">Technical Presentations</p>
+                    </div>
+                </div>
+                <div class="content mt-3">
+                    <p>Experienced in compiling crisp slides to convey complex computing architectures to non-technical stakeholders. I emphasize clean formatting, minimal clutter, robust charts, and modern slide structures over distracting animations to present facts efficiently.</p>
+                    <label class="label mb-1">Proficiency Level: 80%</label>
+                    <progress class="progress is-warning" value="80" max="100">80%</progress>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

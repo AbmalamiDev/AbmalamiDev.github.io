@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <nav class="breadcrumb" aria-label="breadcrumbs">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="is-active"><a href="#" aria-current="page">freeCodeCamp Journey</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="title is-3">My freeCodeCamp Learning Journey</h1>
+    <p class="subtitle is-5">How I earned my Responsive Web Design Certification</p>
+    <hr>
+
+    <div class="columns">
+        <div class="column is-8">
+            <div class="box">
+                <h3 class="title is-4">Expanding My Computing Horizons</h3>
+                <p>
+                    As a 200 Level Computer Science student at Northwest University, Kano, the university syllabus provided solid theory and coding concepts. However, I wanted to gain industry-recognized hands-on web development experience.
+                </p>
+                <p>
+                    I joined <strong>freeCodeCamp.org</strong> and started the <strong>Responsive Web Design Certification</strong> syllabus. It was an amazing experience. Through hours of interactive coding challenges, I built deep proficiency in markup tags, semantic styling, and structured web layouts.
+                </p>
+
+                <h3 class="title is-4 mt-5">Projects Completed</h3>
+                <p>To secure my certification, I had to pass five complex front-end evaluation projects:</p>
+                <ol>
+                    <li><strong>Survey Form:</strong> Designing accessible inputs, selects, radio selections, and validation forms.</li>
+                    <li><strong>Tribute Page:</strong> Building descriptive lists with beautifully adjusted imagery layouts.</li>
+                    <li><strong>Technical Documentation Page:</strong> Structuring a left-hand navigation linking to corresponding nested articles (similar to this portfolio layout!).</li>
+                    <li><strong>Product Landing Page:</strong> Writing embedded video wrappers alongside clean flexbox columns.</li>
+                    <li><strong>Personal Portfolio:</strong> Composing page lists, responsive media screens, and linking profiles.</li>
+                </ol>
+
+                <div class="notification is-success is-light mt-5">
+                    <h5 class="title is-5">Verification Link</h5>
+                    <p>You can verify my official certification credentials directly on freeCodeCamp's network using the unique credential link below:</p>
+                    <p class="mt-2">
+                        <a href='FAKA_FAKA_FCC_LINK' class="button is-success">Verify Authentic Certificate on freeCodeCamp</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-4">
+            <div class="box">
+                <h4 class="title is-5">Official Certificate</h4>
+                <div class="has-text-centered mb-3">
+                    <img src='fcc_certificate.jpg' alt='freeCodeCamp Certificate' onerror='event.target.remove()'>
+                </div>
+                <p class="is-size-7 text-muted has-text-centered mt-2">
+                    <em>Issued by freeCodeCamp.org</em>
+                </p>
+                <hr>
+                <p class="is-size-6">
+                    <strong>Program Core Modules:</strong>
+                </p>
+                <ul class="is-size-7">
+                    <li>Basic HTML &amp; HTML5</li>
+                    <li>Basic CSS Styles</li>
+                    <li>Applied Visual Design</li>
+                    <li>Applied Accessibility</li>
+                    <li>CSS Flexbox &amp; Grid Systems</li>
+                    <li>Responsive Web Design Principles</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

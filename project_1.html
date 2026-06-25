@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <nav class="breadcrumb" aria-label="breadcrumbs">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="is-active"><a href="#" aria-current="page">Cinematic Portal (Project 1)</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="title is-3">Project 1: HTML Movie Review Portal</h1>
+    <p class="subtitle is-5">Merging Front-End HTML Structure with my Cinema Passion</p>
+    <hr>
+
+    <div class="columns">
+        <div class="column is-8">
+            <div class="box">
+                <h3 class="title is-4">Project Overview</h3>
+                <p>
+                    To solidify the HTML layouts and web structures I mastered during my curriculum and self-studies, I developed a <strong>Cinematic Directory Portal</strong>. This custom website acts as a static hub detailing movies that I have watched, categorization by genre, directors, and critical star ratings.
+                </p>
+                <p>
+                    The site holds critical importance because it demonstrates structured HTML5 document outlines including semantic tags such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>.
+                </p>
+
+                <h3 class="title is-4 mt-5">Key Technical Features Implemented</h3>
+                <ul>
+                    <li><strong>Nested Block Components:</strong> Built highly clean grid systems using traditional markup elements.</li>
+                    <li><strong>Data Table Structures:</strong> Incorporated tables displaying Movie Name, Release Year, Genre, Director, and My Personal Ranking.</li>
+                    <li><strong>User Suggestion Form:</strong> Crafted an input interface allowing visitors to suggest new movies to watch (using fields, selects, and text-areas).</li>
+                    <li><strong>Embedded Medias:</strong> Organized images with fallback placeholders and structured descriptions.</li>
+                </ul>
+
+                <h3 class="title is-4 mt-5">Sample Code Representation</h3>
+                <pre style="background: #1e1e1e; color: #dcdcdc; padding: 1.5rem; border-radius: 6px; overflow-x: auto;">
+&lt;section id="movie-reviews"&gt;
+  &lt;h2&gt;Action &amp; Sci-Fi Catalog&lt;/h2&gt;
+  &lt;article class="movie-card"&gt;
+    &lt;h3&gt;Interstellar (2014)&lt;/h3&gt;
+    &lt;p&gt;Director: Christopher Nolan&lt;/p&gt;
+    &lt;span class="rating"&gt;Score: 9.5/10&lt;/span&gt;
+  &lt;/article&gt;
+&lt;/section&gt;</pre>
+            </div>
+        </div>
+
+        <div class="column is-4">
+            <div class="box" style="background-color: #fafbfd;">
+                <h4 class="title is-5">Project Specifications</h4>
+                <p><strong>Primary Technology:</strong><br><span class="tag is-danger">HTML5</span> <span class="tag is-info">Vanilla CSS</span></p>
+                <p><strong>Dev Environment:</strong><br>VS Code Editor</p>
+                <p><strong>Scope:</strong><br>Independent Academic Project</p>
+                <hr>
+                <h4 class="title is-5">What I Learned</h4>
+                <p class="is-size-6">
+                    "I successfully learned how layout elements flow in a natural web browser. This project bridged my love for film with physical computer science engineering implementations."
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <h1 class="title is-3">Get In Touch</h1>
+    <p class="subtitle is-5">Let's collaborate, discuss computing, or share movie recommendations</p>
+    <hr>
+
+    <div class="columns">
+        <div class="column is-5">
+            <div class="box" style="height: 100%;">
+                <h3 class="title is-4">My Contact Details</h3>
+                <p>Feel free to reach out via any of the channels below. I'm always open to talking with fellow students, developers, and potential mentors.</p>
+
+                <div class="mt-5">
+                    <p class="mb-3">
+                        <span class="icon has-text-info"><i class="fas fa-envelope fa-lg"></i></span> 
+                        <strong>Email Address:</strong><br>
+                        <a href="mailto:aliyubellomalami@gmail.com">aliyubellomalami@gmail.com</a>
+                    </p>
+                    <p class="mb-3">
+                        <span class="icon has-text-success"><i class="fas fa-phone-alt fa-lg"></i></span> 
+                        <strong>Mobile Phone:</strong><br>
+                        <a href="tel:08123404145">08123404145</a>
+                    </p>
+                    <p class="mb-3">
+                        <span class="icon has-text-dark"><i class="fab fa-github fa-lg"></i></span> 
+                        <strong>GitHub Profile:</strong><br>
+                        <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">github.com/Abmalami.github.io</a>
+                    </p>
+                    <p class="mb-3">
+                        <span class="icon has-text-primary"><i class="fas fa-university fa-lg"></i></span> 
+                        <strong>Primary Office/Campus:</strong><br>
+                        Department of Computer Science,<br>
+                        Northwest University, Kano, Nigeria.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="column is-7">
+            <div class="box">
+                <h3 class="title is-4">Drop a Message</h3>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for reaching out! This mock contact form has been submitted successfully.');">
+                    <div class="field">
+                        <label class="label">Your Name</label>
+                        <div class="control has-icons-left">
+                            <input class="input" type="text" placeholder="e.g., Aliyu Bello" required>
+                            <span class="icon is-small is-left">
+                                <i class="fas fa-user"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Your Email Address</label>
+                        <div class="control has-icons-left">
+                            <input class="input" type="email" placeholder="e.g., mail@example.com" required>
+                            <span class="icon is-small is-left">
+                                <i class="fas fa-envelope"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Subject</label>
+                        <div class="control">
+                            <input class="input" type="text" placeholder="e.g., Internship Inquiry / Code Help" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label">Your Message</label>
+                        <div class="control">
+                            <textarea class="textarea" placeholder="Write your thoughts or queries here..." rows="5" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <div class="control">
+                            <button type="submit" class="button is-primary is-fullwidth">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

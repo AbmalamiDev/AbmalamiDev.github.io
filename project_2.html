@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIYU BELLO - Computer Science Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="mobile-header">
+        <span class="mobile-brand">ALIYU BELLO</span>
+        <button class="burger navbar-burger" id="sidebar-burger" aria-label="menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation Container -->
+        <nav class="sidebar" id="sidebar-menu-panel">
+            <div class="sidebar-brand">
+                <div class="profile-image-container mb-3">
+                    <img src='profile.jpg' alt='ALIYU BELLO Profile Picture'>
+                </div>
+                <h3 class="title is-5 has-text-white">Aliyu Bello</h3>
+                <p class="subtitle is-7 has-text-light">CS Student | NWU Kano</p>
+            </div>
+
+            <div class="sidebar-menu">
+                <p class="menu-label">Main Navigation</p>
+                <ul class="menu-list">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About Me</a></li>
+                    <li><a href="resume.html"><i class="fas fa-file-alt"></i> Academic Resume</a></li>
+                    <li><a href="skills.html"><i class="fas fa-tools"></i> Core Skills</a></li>
+                    <li><a href="coursework.html"><i class="fas fa-book"></i> Coursework</a></li>
+                </ul>
+
+                <p class="menu-label">Portfolio Projects</p>
+                <ul class="menu-list">
+                    <li><a href="project_1.html"><i class="fas fa-code"></i> Project 1: HTML Portal</a></li>
+                    <li><a href="project_2.html"><i class="fas fa-file-excel"></i> Project 2: Student Tracker</a></li>
+                </ul>
+
+                <p class="menu-label">My Path</p>
+                <ul class="menu-list">
+                    <li><a href="fcc_journey.html"><i class="fab fa-free-code-camp"></i> My Learning Journey</a></li>
+                    <li><a href="goals.html"><i class="fas fa-bullseye"></i> Career Goals</a></li>
+                    <li><a href="hobbies.html"><i class="fas fa-film"></i> Hobbies & Interests</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Workspace -->
+        <div class="main-wrapper">
+            <main class="main-content">
+                <div class="content">
+    <nav class="breadcrumb" aria-label="breadcrumbs">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="is-active"><a href="#" aria-current="page">Student Record Tracker (Project 2)</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="title is-3">Project 2: Excel Academic Record Tracker</h1>
+    <p class="subtitle is-5">Constructing Automated Data Analysis Frameworks</p>
+    <hr>
+
+    <div class="columns">
+        <div class="column is-8">
+            <div class="box">
+                <h3 class="title is-4">Project Overview</h3>
+                <p>
+                    As a 200 Level student at Northwest University, I noticed that class coordinators and student groups spend a lot of time manually calculating grade aggregates, attendances, and performance curves. To offer a solid solution, I designed an <strong>Excel Student Performance Tracker</strong>.
+                </p>
+                <p>
+                    This is an extensive workbook programmed to log, sort, analyze, and render visual data parameters for more than 50 computer science classmates.
+                </p>
+
+                <h3 class="title is-4 mt-5">Key Computational Functions Developed</h3>
+                <ul>
+                    <li><strong>Complex Logical Formulae:</strong> Wrote mathematical sheets employing nested <code>IF</code> statements, <code>VLOOKUP</code> models to cross-reference Student IDs, and <code>SUMIFS</code> to filter passing parameters.</li>
+                    <li><strong>Automated Formatting:</strong> Configured cells to automatically turn Red, Yellow, or Green depending on score metrics (Conditional Formatting) to spot lagging classmates instantly.</li>
+                    <li><strong>Data Analysis Dashboards:</strong> Designed dynamic bar graphs charting grade distributions alongside pie charts tracking regional classroom attendance levels.</li>
+                </ul>
+
+                <h3 class="title is-4 mt-5">Analytical Architecture</h3>
+                <table class="table is-bordered is-striped is-fullwidth">
+                    <thead>
+                        <tr>
+                            <th>Column Data Set</th>
+                            <th>Formatting Model</th>
+                            <th>Operational Formula Applied</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CA Scores (Max 40)</td>
+                            <td>Standard Numeric</td>
+                            <td>Inputted directly from raw quiz sheets</td>
+                        </tr>
+                        <tr>
+                            <td>Exam Scores (Max 60)</td>
+                            <td>Standard Numeric</td>
+                            <td>Inputted directly from exam results</td>
+                        </tr>
+                        <tr>
+                            <td>Total Marks (Max 100)</td>
+                            <td>Aggregated Auto</td>
+                            <td><code>=SUM(CA_Score + Exam_Score)</code></td>
+                        </tr>
+                        <tr>
+                            <td>Letter Grade</td>
+                            <td>Color Coded Status</td>
+                            <td><code>=IF(Total>=70, "A", IF(Total>=60, "B", "C"))</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="column is-4">
+            <div class="box" style="background-color: #fafbfd;">
+                <h4 class="title is-5">Project Specifications</h4>
+                <p><strong>Primary Technology:</strong><br><span class="tag is-success">Microsoft Excel</span> <span class="tag is-info">MS Word</span></p>
+                <p><strong>Application Focus:</strong><br>Classroom Data Automation</p>
+                <hr>
+                <h4 class="title is-5">What I Learned</h4>
+                <p class="is-size-6">
+                    "I realized spreadsheet tools can handle big chunks of class information like real databases. Utilizing formulas correctly cuts hours of redundant human entry work."
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+            </main>
+
+            <footer class="footer-custom">
+                <div class="content has-text-centered">
+                    <p>
+                        <strong>Portfolio</strong> by <a href="https://github.com/Abmalami.github.io" target="_blank" rel="noopener noreferrer">Aliyu Bello</a>. 
+                        Designed & Built using <a href="https://bulma.io/" target="_blank">Bulma</a>.
+                    </p>
+                    <p class="is-size-7">
+                        &copy; 2026 Aliyu Bello. All Rights Reserved. | Northwest University, Kano
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
